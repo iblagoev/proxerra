@@ -1,0 +1,22 @@
+proxmox_endpoint = "https://10.0.50.3:8006/"
+proxmox_node     = "bgpvep03"
+proxmox_region   = "orion"
+boot_datastore   = "local-lvm"
+
+# Services must be the SDN VNet ID, not only its display alias.
+services_vnet = "Services"
+iso_datastore = "local"
+worker4_vm_id = 807
+
+# Prefer trusting the Proxmox CA. Enable only for your self-signed lab API.
+# proxmox_insecure = true
+
+# Existing cluster identity is read from this private, ignored file.
+talos_credentials_file = "secrets/soflab-talos.json"
+
+worker1_node      = "bgpvep02"
+worker2_node      = "bgpvep02"
+worker3_node       = "bgpvep03"
+worker3_vm_id      = 806
+worker3_mac        = "00:50:56:b4:6b:a4"
+worker3_gpu_mapping = "worker3-uhd630"
